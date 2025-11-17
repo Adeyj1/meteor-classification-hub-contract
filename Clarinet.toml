@@ -1,0 +1,23 @@
+[project]
+name = "meteor-classification-hub-contract"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/meteor-classification-hub-contract/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.meteor-classification-hub-contract]
+path = "contracts/meteor-classification-hub-contract.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false

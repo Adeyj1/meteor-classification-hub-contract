@@ -1,0 +1,1 @@
+# meteor-classification-hub-contract
